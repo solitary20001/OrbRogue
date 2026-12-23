@@ -1,0 +1,28 @@
+﻿Orb Rogue 角色換圖
+
+在遊戲中按 F2 或點左上方「角色換圖」。選擇角色，按「選擇圖片」，開啟一張 PNG。
+圖片會立即存到這個遊戲的 Assets 資料夾。按 Esc 或「返回遊戲」套用，無須重新開局。
+選圖時戰鬥計時停止。原本已暫停、在商店或在選牌時，離開換圖視窗仍會停在原畫面。
+
+想恢復原創圖，選取角色並按「還原預設圖」。換下的自訂檔會移至 Assets\Backup。
+若要找回舊圖，在選檔視窗打開 Backup 資料夾，選擇對應的時間與檔名即可。
+建議使用四周留白少、背景透明的 PNG。程式會依原比例縮放，不會自動去背。
+
+檔案對照
+  主角         player.png    機械貓頭鷹
+  第一波       enemy-0.png   遊蕩者
+               enemy-4.png   疾風蝠
+               enemy-5.png   石芽
+  第二波       enemy-1.png   迅爪
+               enemy-2.png   鐵殼
+               enemy-6.png   雷刺
+               enemy-7.png   熔蠶
+  第三波精英   enemy-3.png   核心看守
+               enemy-8.png   追影狼王
+               enemy-9.png   岩冠巨像
+  第三關首領   boss.png      燼冠紅龍，出現在第三關決戰。
+
+手動換圖時，請放在 OrbCourseDemo.exe 旁的 Assets 資料夾，保留 Defaults 內的原創檔。
+程式依序嘗試該角色的自訂圖與預設圖。兩者都不可用時，敵人會嘗試共用的 enemy.png，
+最後使用內建圖形。另支援 orb-lightning.png、orb-frost.png、orb-dark.png 和 application.ico。
+遊戲角色與 Windows 圖示各自獨立。更換主角不會連動修改程式圖示。

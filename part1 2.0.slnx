@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CppCLR_WinFormsProject1/CppCLR_WinFormsProject1.vcxproj" Id="2b8a8701-516c-44e0-a4fc-46498f955913" />
+</Solution>

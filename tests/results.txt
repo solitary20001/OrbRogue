@@ -1,0 +1,5 @@
+Queue: 6561 sequences, 52488 pushes passed
+Expansion and invalid input passed
+Fusion: 216 triples, 648 comparisons passed
+Cards: 20 pairs and 4 triples passed
+Movement: direction and arrival passed
